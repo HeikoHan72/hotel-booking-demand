@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.spyproject/
+.ipynb_checkpoints/
+.vscode/
+.env
+.DS_Store
+CLAUDE.local.md
