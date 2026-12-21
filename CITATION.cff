@@ -8,7 +8,7 @@ authors:
 repository-code: "https://github.com/HeikoHan72/hotel-booking-demand"
 license: MIT
 version: 0.2.0
-date-released: 2026-12-18
+date-released: 2026-12-21
 abstract: >-
   Exploratory analysis of 119,390 bookings of a city hotel and a resort hotel
   in Portugal (July 2015 to August 2017): country of origin of bookings,
