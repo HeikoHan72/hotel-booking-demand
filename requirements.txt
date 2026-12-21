@@ -1,0 +1,8 @@
+# Tested with Python 3.13.13 (pandas 3.0 and numpy 2.4 require Python 3.11 or newer)
+pandas==3.0.2
+matplotlib==3.10.8
+seaborn==0.13.2
+plotly==6.6.0
+tabulate==0.10.0
+# Installed together with pandas and matplotlib; pinned to the tested version
+numpy==2.4.6

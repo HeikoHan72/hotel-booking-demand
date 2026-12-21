@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "Hotel Booking Demand - Exploratory Data Analysis"
+type: software
+authors:
+  - family-names: Han
+    given-names: Heiko
+repository-code: "https://github.com/HeikoHan72/hotel-booking-demand"
+license: MIT
+version: 0.2.0
+date-released: 2026-12-18
+abstract: >-
+  Exploratory analysis of 119,390 bookings of a city hotel and a resort hotel
+  in Portugal (July 2015 to August 2017): country of origin of bookings,
+  cancellations, lead time, prices and segments by party composition. The
+  repository contains the analysis script, tests, tables and figures.
+keywords:
+  - exploratory-data-analysis
+  - hotel-booking
+  - data-visualization
+  - pandas
+  - python
+references:
+  - type: article
+    authors:
+      - family-names: Antonio
+        given-names: Nuno
+      - name-particle: de
+        family-names: Almeida
+        given-names: Ana
+      - family-names: Nunes
+        given-names: Luis
+    title: "Hotel booking demand datasets"
+    journal: "Data in Brief"
+    volume: 22
+    year: 2019
+    doi: 10.1016/j.dib.2018.11.126
+    license: CC-BY-4.0

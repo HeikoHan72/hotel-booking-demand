@@ -1,0 +1,14 @@
+# Konfiguration für ruff und pytest. Das Projekt ist kein Paket; die Abhängigkeiten stehen in requirements.txt.
+[tool.ruff]
+line-length = 110
+src = ["optimiert"]
+# Die beiden Originalskripte, die Prüfskripte und die Ergebnisse bleiben unverändert und werden nicht geprüft.
+extend-exclude = ["EDA - Hotel Bookings Demand.py", "optimiertes script.py", "pruefung", "results"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+# E501 (Zeilenlänge) ist ausgeschaltet: Kommentare, Docstrings und Konsolenausgaben enthalten lange deutsche Texte.
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
